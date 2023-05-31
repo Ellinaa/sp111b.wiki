@@ -3,7 +3,7 @@
 [W1](W1) | 2月15日 |
 [W2](W2) | 2月22日 | [習題1](https://github.com/Ellinaa/sp111b/blob/main/EX/1.cpp)
 [W3](W3) | 3月1日 |  
-[W4](W4) | 3月8日 | [習題2]()
+[W4](W4) | 3月8日 | [習題2](https://github.com/Ellinaa/sp111b/blob/main/EX/2.c)
 [W5](W5) | 3月15日 | [習題3]()
 [W6](W6) | 3月22日 | 
 [W7](W7) | 3月29日 |  
