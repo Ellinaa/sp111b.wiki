@@ -6,4 +6,4 @@
 
 [cccbook/cpu2os](https://github.com/cccbook/cpu2os)
 
-[陳鍾誠YouTube](https://www.youtube.com/@ccckmit/streams)
+[陳鍾誠YouTube](https://www.youtube.com/@ccckmit)
