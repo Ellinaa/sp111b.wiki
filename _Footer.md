@@ -5,3 +5,5 @@
 [陳鍾誠的課程社團](https://www.facebook.com/groups/ccccourse/)
 
 [cccbook/cpu2os](https://github.com/cccbook/cpu2os)
+
+[陳鍾誠YouTube](https://www.youtube.com/@ccckmit/streams)
